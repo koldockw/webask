@@ -1,0 +1,21 @@
+{
+  "name": "portfolio-management-express",
+  "version": "1.0.0",
+  "description": "Personal Portfolio Management System built with Node.js and Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mvc",
+    "portfolio"
+  ],
+  "author": "Bakdaulet Bazarbayev",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
